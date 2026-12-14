@@ -22,6 +22,7 @@ I like taking devices apart and figuring out how the software fits back together
 
 | | |
 | --- | --- |
+| **[ReCoreUI 9 Ultra ↗](https://github.com/jaf1887/ReCoreUI-M14-5G)** | I'm working on a One UI 9 port for the Galaxy M14 5G using the Galaxy M17 5G as the planned firmware base. Device testing is still pending. |
 | **[JAF Kernel ↗](https://github.com/jaf1887/kernel-m14x)** | My Galaxy M14 5G runs a One UI 8.5 port from the S23 FE. I'm working on an experimental ARM64 kernel build for that setup. |
 | **[Sixth Form Tutor ↗](https://github.com/jaf1887/sixth-form-tutor)** | A SwiftUI revision tracker I built around my three subjects. Progress stays on the iPhone or iPad, with no account required. |
 
